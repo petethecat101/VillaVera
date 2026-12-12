@@ -1,0 +1,86 @@
+ART 167 — Week 10 DevTools Log
+Name: Yolanda Villagran
+
+A) Elements panel checks
+
+1) Selected element:
+   - What I clicked on: I inspected the header and navigation, then selected the Home navigation link (<a> element).
+   - CSS rule applied: header nav a { font-family: "Montserrat", Arial, Helvetica, sans-serif; font-weight: 600; }
+   - Where it comes from: css/styles.css, Week 9: Typography section near the beginning of the stylesheet.
+
+2) Box model check (Computed tab):
+   - Element checked: <h1> (page heading).
+   - Computed margin: top 0px; right 0px; bottom 9.6px; left 0px.
+   - The 9.6px bottom margin comes from margin: 0 0 0.6rem 0; the browser converts 0.6rem to 9.6px when the root font size is 16px.
+   - The universal selector (*) sets box-sizing: border-box.
+
+3) Any errors? (YES/NO): NO
+   - After refreshing the page, no errors appeared in the Console.
+
+B) Console panel checks
+
+No Console errors were observed during the original Week 10 check. Recheck after the final CSS changes.
+
+C) Network panel checks
+
+4) Confirm styles.css loaded (YES/NO): YES
+5) Confirm Google Fonts loaded (YES/NO): YES
+   - These were observed during the original Week 10 check. Recheck after the final CSS changes.
+
+D) Two fixes I made (required)
+
+Fix 1:
+   - Problem: The page heading was not centered.
+   - Found using: Elements panel.
+   - File changed: css/styles.css.
+   - What I changed: Applied text-align: center to the header.
+   - Verified fix: Refreshed the page, inspected the header in the Elements panel, confirmed text-align: center was active, and visually confirmed that the heading was centered.
+
+Fix 2:
+   - Problem: The navigation links were not centered beneath the heading.
+   - Found using: Elements panel.
+   - File changed: css/styles.css.
+   - What I changed: Centered the navigation container and navigation list while retaining float: left on each navigation list item, as required by the Week 7 float exercise.
+   - Verified fix: Refreshed the page, inspected the navigation in Elements, confirmed the centering rule was active and the list items used float: left, and visually confirmed that the links appeared in one centered horizontal row.
+
+E) Keyboard focus verification
+
+The stylesheet includes:
+   header nav a:focus { outline: 2px solid currentColor; outline-offset: 2px; }
+
+Manual test to complete after opening the site:
+   - Press Tab repeatedly until Home, About, Work, and Contact receive keyboard focus.
+   - Confirm that each focused link has a visible outline.
+   - Record the result here: ______________________________
+
+F) Final HTML validation
+
+Run index.html, about.html, work.html, and contact.html through the W3C HTML Validator after the final edits. Record the actual results below; do not mark PASS until each page has been checked.
+
+   - index.html: ______________________________
+   - about.html: ______________________________
+   - work.html: ______________________________
+   - contact.html: ______________________________
+
+G) Final site verification checklist
+
+Complete these checks in the browser after the final CSS changes:
+
+   [ ] Home, About, Work, and Contact navigation links work on all four pages.
+   [ ] styles.css loads in the Network panel.
+   [ ] Montserrat and Cormorant Garamond load in the Network panel.
+   [ ] Console has no errors.
+   [ ] Navigation list items use float: left.
+   [ ] Navigation group remains centered in one horizontal row.
+   [ ] Keyboard focus outline is visible when navigating with Tab.
+   [ ] Home sprite icon appears.
+   [ ] Work sprite icon appears.
+   [ ] Contact sprite icon appears.
+   [ ] About has no sprite icon.
+   [ ] Hero image and dark overlay display; “Bonjour” and introductory text remain readable.
+   [ ] Header gradient appears.
+   [ ] Featured badge appears over the image.
+   [ ] Video plays.
+   [ ] Audio plays.
+   [ ] Contact form required fields behave correctly.
+   [ ] Work table displays correctly.

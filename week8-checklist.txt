@@ -1,0 +1,68 @@
+ART 167 — Week 8 Midterm Checklist
+Name: Yolanda Villagran
+
+Link test (PASS/FAIL): PASS
+
+From index.html: Home/About/Work/Contact: PASS
+
+From about.html: Home/About/Work/Contact: PASS
+
+From work.html: Home/About/Work/Contact: PASS
+
+From contact.html: Home/About/Work/Contact: PASS
+
+Media test (PASS/FAIL): PASS
+
+index image loads (img/photo-1): PASS
+
+index video plays (media/flower.mp4): PASS
+
+about image loads (img/photo-2): PASS
+
+about SVG loads (img/icon.svg): PASS
+
+about audio plays (media/t-rex-roar.mp3): PASS
+
+Form test (PASS/FAIL): PASS
+
+required fields prevent blank submit: PASS
+
+all inputs have label + id + name: PASS
+
+Table test (PASS/FAIL): PASS
+
+table has caption + thead + tbody: PASS
+
+table uses th scope=col and th scope=row: PASS
+
+CSS test (PASS/FAIL): PASS
+
+styles.css loads on all pages: PASS
+
+nav is horizontal and links still work: PASS
+
+overlay badge appears on index: PASS
+
+.highlight styling shows on about: PASS
+
+Validator (PASS/FAIL): PASS
+
+index.html 0 errors: PASS
+
+about.html 0 errors: PASS
+
+work.html 0 errors: PASS
+
+contact.html 0 errors: PASS
+
+Fix log (list at least 3 fixes you made):
+
+Fix 1: Renamed the Week 8 checklist file to week8-checklist.txt.
+
+Fix 2: I deleted the second copy of my image on the index page.
+
+Fix 3: Removed the extra margin and padding from the navigation list to improve spacing and consistency.
+
+One improvement I will focus on next week:
+
+I will focus on improving the visual design and consistency of my site while continuing to keep the HTML structure, navigation, and accessibility features working correctly.

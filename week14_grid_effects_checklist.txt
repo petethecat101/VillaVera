@@ -1,0 +1,23 @@
+ART 167 — Week 14 Grid + Effects Checklist
+Name: _____YOLANDA VILLAGRAN_____________________
+
+GRID TESTS (PASS/FAIL)
+A) Desktop (~1200px): projects form multiple columns: _PASS___
+B) Medium (~800px): grid still looks clean (no overflow): _PASS___
+C) Phone (~375px): projects become 1 column: _PASS___
+D) Featured project spans taller on desktop (>=850px): PASS____
+E) No horizontal scrolling: _PASS___
+
+EFFECTS + ACCESSIBILITY (PASS/FAIL)
+F) Project cards have border-radius + box-shadow: _PASS___
+G) Project cards lift slightly on hover: _PASS___
+H) Nav links show hover feedback: _PASS___
+I) Nav links show focus outline when tabbing: _PASS___
+J) Submit button shows hover + focus feedback: PASS____
+K) One animation exists and is subtle: _PASS___
+L) prefers-reduced-motion rule exists: __PASS__
+
+FIX LOG (at least 2 fixes or improvements)
+- Fix 1: __Fixed the contact page message box overflowing on mobile by adding width: 100%, max-width: 100%, and box-sizing: border-box to the textarea.________________________________________
+- Fix 2: __Improved responsive project card layout using CSS Grid.________________________________________
+

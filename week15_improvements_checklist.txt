@@ -1,0 +1,25 @@
+ART 167 — Week 15 Improvements
+VillaVera Studio
+
+IMPLEMENTED IN THE STYLESHEET / HTML
+[Done] Added max-width: 100% to input, select, and textarea controls.
+[Done] Added min-width: 0 to fieldset.
+[Done] Kept the existing textarea width: 100%, max-width: 100%, and box-sizing: border-box rule.
+[Done] Added smaller body margins and main padding inside the existing 600px media query.
+[Done] Styled the Submit button in warm brown and kept Reset visually secondary.
+[Done] Expanded reduced-motion rules to prevent project-card and Submit-button transforms.
+[Done] Added project heading and description hierarchy styles.
+[Done] Added a subtle featured-project background, border, and Featured Project label.
+[Done] Added Services table spacing, borders, alignment, and header background.
+[Done] Changed navigation focus outline offset to -2px to keep the indicator within the navigation area.
+
+BROWSER TESTING — COMPLETE THESE BEFORE MARKING PASS
+[ ] 1200px: multiple project columns; featured project spans two rows; navigation, hover, and keyboard focus work.
+[ ] 850px: featured project still spans two rows; grid remains contained.
+[ ] 768px: featured project returns to a normal card; media remains responsive.
+[ ] 375px: one project column; stacked navigation; sprite icons positioned; form fields fit; Services table usable; no page-wide horizontal scrolling.
+[ ] Test Submit and Reset buttons.
+[ ] Enable the operating system/browser reduced-motion preference and verify that project cards and Submit do not move.
+[ ] Validate index.html, about.html, work.html, and contact.html with the W3C HTML Validator; correct any reported errors.
+
+Note: The CSS and HTML edits above have been applied to this project copy. The browser tests and W3C validation are intentionally left unchecked because they require live testing.

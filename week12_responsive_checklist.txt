@@ -1,0 +1,29 @@
+ART 167 — Week 12 Responsive Checklist
+Name: Yolanda Villagran
+
+Test widths (open each page in the browser at the listed viewport width).
+After testing, replace RETEST REQUIRED with PASS or FAIL based on what you observe.
+
+A) 375px wide (phone)
+ - Navigation is easy to tap and not cramped: RETEST REQUIRED
+ - Images, video, and audio fit within the page: RETEST REQUIRED
+ - Work projects stack cleanly: RETEST REQUIRED
+ - No horizontal scrolling: RETEST REQUIRED
+
+B) 768px wide (tablet)
+ - Navigation works and looks clean: RETEST REQUIRED
+ - Images and media fit within the page: RETEST REQUIRED
+ - Work projects show 2 columns (if space allows): RETEST REQUIRED
+
+C) 1200px wide (desktop)
+ - Text line length stays readable (max-width): RETEST REQUIRED
+ - Images and media display correctly: RETEST REQUIRED
+ - Work projects show 3 columns (if space allows): RETEST REQUIRED
+
+Fix log (implemented changes; verify visually in browser)
+- Added the viewport meta tag to all four HTML pages so mobile browsers use the device width.
+- Added general responsive rules for all images and videos (max-width: 100%; height: auto) and audio (max-width: 100%).
+- Set the main content maximum width to 900px for readable desktop line lengths.
+- Kept the required 900px and 600px media queries.
+- At 600px and below, navigation links stack, sprite icons scale down, project cards become full width, and tables can scroll within their own area instead of forcing page-wide horizontal scrolling.
+- Kept the existing four pages, images, sprite, hero, form, table, video, audio, and project content.
